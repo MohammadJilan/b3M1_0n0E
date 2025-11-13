@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>babygurl.exe</title>
+
+    <!-- fireworks -->
+    <link rel="stylesheet" href="fireworks.css"/>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- fonts -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Momo+Trust+Display&family=Sixtyfour&family=Stack+Sans+Text:wght@200..700&display=swap');
+    </style>
+
+    <!-- animations -->
+
+    <style>
+      .funny-walk {
+        animation: wobbleWalk 3s linear forwards; /* 3s linear motion, ends at final position */
+      }
+
+      .smoke-screen{
+        animation: smokeScreen 3s ease-out forwards; /* 5s fade out */
+      }
+
+      .sudden-erection{
+        animation: popBounce 0.6s ease-out forwards;
+      }
+
+      .fade-in{
+        animation: fadeIn 3s ease forwards; /* 1.5 seconds, ease timing, keep final state */
+      }
+
+      .twerk {
+        animation: shakeAnim 0.5s ease-in-out infinite; /* repeat forever */
+        transform-origin: center; /* rotate around center */
+      }
+    
+      @keyframes wobbleWalk {
+        0% {
+          transform: translateX(-200px) rotate(0deg); /* start off-screen */
+        }
+        10% {
+          transform: translateX(-180px) rotate(-15deg);
+        }
+        20% {
+          transform: translateX(-160px) rotate(15deg);
+        }
+        30% {
+          transform: translateX(-140px) rotate(-15deg);
+        }
+        40% {
+          transform: translateX(-120px) rotate(15deg);
+        }
+        50% {
+          transform: translateX(-100px) rotate(-15deg);
+        }
+        60% {
+          transform: translateX(-80px) rotate(15deg);
+        }
+        70% {
+          transform: translateX(-60px) rotate(-15deg);
+        }
+        80% {
+          transform: translateX(-40px) rotate(15deg);
+        }
+        90% {
+          transform: translateX(-20px) rotate(-15deg);
+        }
+        100% {
+          transform: translateX(0) rotate(0deg); /* final position */
+        }
+      }
+
+      @keyframes smokeScreen {
+        0% {
+          opacity: 1; /* fully visible */
+        }
+        100% {
+          opacity: 0; /* fully invisible */
+        }
+      }
+
+      @keyframes popBounce {
+        0% {
+          transform: scale(1); /* starting size */
+        }
+        50% {
+          transform: scale(1.5); /* overshoot */
+        }
+        70% {
+          transform: scale(0.9); /* undershoot */
+        }
+        90% {
+          transform: scale(1.5); /* small bounce back */
+        }
+        100% {
+          transform: scale(3); /* settle to normal */
+        }
+      }
+
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+        }
+        100% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes shakeAnim {
+        0%   { transform: rotate(0deg) scale(3); }
+        25%  { transform: rotate(-5deg) scale(3); } /* rotate left */
+        50%  { transform: rotate(5deg) scale(3); }  /* rotate right */
+        75%  { transform: rotate(-5deg) scale(3); }
+        100% { transform: rotate(0deg) scale(3); }
+      }
+      
+    </style>
+    
+  </head>
+
+  <body class="bg-black font-['Momo_Trust_Display']">
+  <div id="fireworks" class="pyro hidden">
+      <div class="before"></div>
+      <div class="after"></div>
+  </div>
+  
+    <img id="smoke_screen" src="media/smoke_screen.png" class="w-[200px] fixed" style="top: calc(50vh - 80px); left: calc(50vw - 100px); z-index:999; opacity: 0;" />
+
+    
+    <div id="page1" class="w-100 h-[100vh] flex flex-col justify-center items-center">
+
+      <div class="text-white h-[400px] w-[300px] bg-[#2f5287] rounded-[20px] flex flex-col justify-center items-center gap-[15px]">
+
+        <div>
+          <img src="media/mic.png" class="w-[160px] mb-[10px]" />
+        </div>
+        <div class="color-white">Procced if you dare.</div>
+        <div id="start-button" class="text-[#2f5287] p-[10px] bg-white rounded-[10px]">Click me</div>
+
+      
+      </div>
+    </div>
+
+    <div id="page2" class="w-100 h-[70vh] justify-center items-center hidden">
+      <div>
+        <img id="me_fr" src="media/me_fr.png" class="w-[100px] hidden" />
+        <img id="knee" src="media/knee.png" class="w-[100px] hidden" />
+        
+      </div>
+    </div>
+
+    <div id="ask" class="text-white flex flex-col gap-2 w-100 text-center justify-center items-center opacity-0">
+      <div class="font-[Sixtyfour] text-[25px]">NABEELA HESKE</div>
+      <div class="flex flex-col gap-4 justify-center items-center">
+        <div>Will you be my Girlfriend?</div>
+        <div id="yes" class="p-[5px] bg-[#2f5287] rounded-[10px] w-[100px] hover:cursor-pointer">YES</div>
+        <div id="letmeknow" onclick="window.location.href='https://wa.me/27790897097?text=I%27m%20all%20yours%20BigDaddyJ'" class="p-[5px] bg-[#2f5287] rounded-[10px] w-[200px] hidden hover:cursor-pointer">Aren't you gonna let me know?</div>
+      </div>
+    </div>
+
+    <!-- Your JS file -->
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
+
